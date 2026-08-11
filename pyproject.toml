@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "svg-prepare-inlays"
+version = "0.1.0"
+description = "Subtract front-painted SVG shapes from shapes behind them"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+authors = [{name = "James Walker"}]
+requires-python = ">=3.10"
+dependencies = [
+  "lxml>=5.0",
+  "shapely>=2.0",
+  "svgpathtools>=1.6",
+]
+
+[project.scripts]
+svg-prepare-inlays = "svg_prepare_inlays:main"
+
+[project.urls]
+Homepage = "https://github.com/jlwa1ker/svg-prepare-inlays"
+Repository = "https://github.com/jlwa1ker/svg-prepare-inlays"
+
+[tool.setuptools]
+py-modules = ["svg_prepare_inlays"]
